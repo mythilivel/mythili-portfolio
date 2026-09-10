@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mythili Velapakam, Full Stack Developer and Data Scientist. MS Data Science at UC San Diego.">
+  <title>Mythili Velapakam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">MV</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#beyond">Beyond Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Mythili<br>Velapakam</h1>
+      <p class="hero-tagline">A data scientist and experienced full-stack developer, always looking to learn and grow in the tech space.</p>
+      <div class="hero-meta">
+        <span class="hero-badge">MS Data Science · UC San Diego</span>
+        <span class="hero-location">Folsom, California</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="#contact" class="btn btn-outline">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <p class="about-lead">
+            I'm a graduate student at UC San Diego pursuing a Master's in Data Science, with over two years of full-stack development experience at Qualcomm. I'm currently a Graduate Software Application Development Intern at Intel, where I'm building ML based applications and production automation systems.
+          </p>
+          <p>
+            My current research interest lies in understanding how AI agents perform on long-horizon tasks and what factors cause them to fail. I'm actively reviewing literature in this space while connecting it to my experience building data pipelines, ML systems, and production applications.
+          </p>
+        </div>
+        <div class="stats-row">
+          <div class="stat">
+            <span class="stat-value">3.97</span>
+            <span class="stat-label">MS GPA</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">2+</span>
+            <span class="stat-label">Years Industry</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">8+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">1</span>
+            <span class="stat-label">Publication</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card featured">
+            <div class="project-card-top">
+              <span class="project-year">2026</span>
+              <a href="https://github.com/mythilivel/VisaCompass" target="_blank" rel="noopener noreferrer" class="project-github" aria-label="View VisaCompass on GitHub">GitHub →</a>
+            </div>
+            <h3><span class="project-icons" aria-hidden="true">🌍</span> VisaCompass</h3>
+            <p class="project-subtitle">Immigration Intelligence Dashboard</p>
+            <ul class="project-details">
+              <li>Built a Dockerized Python ETL pipeline ingesting H-1B LCA, PERM, DOS visa statistics, and USCIS Employer Data Hub datasets.</li>
+              <li>Stored relational data in PostgreSQL and modeled employer-city-industry relationships in Neo4j for graph analytics.</li>
+              <li>Developed a Streamlit dashboard with SQL-based labor market insights and Cypher queries for similarity, ego networks, and centrality.</li>
+              <li>Implemented semantic search over the USCIS Policy Manual using SentenceTransformers embeddings and Qdrant vector retrieval.</li>
+            </ul>
+            <div class="project-tags">
+              <span>Python</span><span>PostgreSQL</span><span>Neo4j</span><span>Streamlit</span><span>Qdrant</span><span>Docker</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-year">2025</span>
+            <h3><span class="project-icons" aria-hidden="true">🎵</span> SENEMO</h3>
+            <p class="project-subtitle">Emotion-Driven Music Recommendation</p>
+            <p class="project-summary">Predicts emotional state from physiological signals and recommends music based on valence-arousal mapping.</p>
+            <ul class="project-details">
+              <li>Built a PyTorch CNN with time and channel attention to predict valence-arousal from ECG, EDA, EEG, and BVP signals.</li>
+              <li>Performed exploratory data analysis and signal preprocessing across multimodal datasets.</li>
+              <li>Validated with cross-dataset evaluation on K-EmoCon and DREAMER; mapped emotions to music via Last.fm.</li>
+            </ul>
+            <div class="project-tags">
+              <span>PyTorch</span><span>CNN</span><span>Signal Processing</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-year">2025</span>
+            <h3><span class="project-icons" aria-hidden="true">📱</span> Mobile Sensor Analysis</h3>
+            <p class="project-subtitle">Shake Detection &amp; Activity Recognition</p>
+            <p class="project-summary">End-to-end system from Android sensor data collection to ML-based human activity classification.</p>
+            <ul class="project-details">
+              <li>Developed an Android app to capture and visualize real-time accelerometer and barometer data for shake detection and step counting.</li>
+              <li>Built a Python ML pipeline with time and frequency domain feature extraction, t-SNE visualization, and KNN/Random Forest models.</li>
+            </ul>
+            <div class="project-tags">
+              <span>Android</span><span>Python</span><span>ML</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-year">2024</span>
+            <h3><span class="project-icons" aria-hidden="true">📰</span> QBytes</h3>
+            <p class="project-subtitle">AI Agents Newsletter Generator</p>
+            <p class="project-summary">Multi-agent system that automates newsletter production from uploaded documents, text, and images.</p>
+            <ul class="project-details">
+              <li>Built with Python, DragonAI (Qualcomm's internal LLM), and Streamlit using specialized agents for content cleaning, editorial transformation, and template population.</li>
+              <li>Ranked top 14 of 100+ entries at the Qualcomm OneIT Hackathon within a 24-hour timeframe.</li>
+            </ul>
+            <div class="project-tags">
+              <span>Python</span><span>LLM Agents</span><span>Streamlit</span>
+            </div>
+          </article>
+
+                    <article class="project-card">
+            <span class="project-year">2023</span>
+            <h3><span class="project-icons" aria-hidden="true">🍱</span> My Lunch Mate App</h3>
+            <p class="project-subtitle">Social Connection App</p>
+            <p class="project-summary">A social matching application that connects users through shared interests to encourage real-world interaction and community building.</p>
+            <ul class="project-details">
+              <li>Developed an app to match individuals through shared interests and encourage real-world social interaction.</li>
+              <li>Implemented a file-based retrieval system and simple menu navigation for user profiles and interest matching.</li>
+            </ul>
+            <div class="project-tags">
+              <span>Java</span><span>File I/O</span><span>UI</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-year">2023</span>
+            <h3><span class="project-icons" aria-hidden="true">🔥</span> Forest Fire Detection</h3>
+            <p class="project-subtitle">CNN Comparative Study · Published</p>
+            <p class="project-summary">Compared CNN architectures for forest fire image classification, with a published paper in IJCSE.</p>
+            <ul class="project-details">
+              <li>Implemented VGG16 CNNs for forest fire detection, achieving 97.6% accuracy with TensorFlow.</li>
+              <li>Compared TensorFlow and Theano frameworks through collaborative dataset analysis and model evaluation.</li>
+              <li>Attempted deployment on a PYNQ Z2 FPGA board for embedded ML inference.</li>
+            </ul>
+            <div class="project-tags">
+              <span>TensorFlow</span><span>CNN</span><span>FPGA</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-year">2023</span>
+            <h3><span class="project-icons" aria-hidden="true">✍️</span> Kannada Digit Dataset</h3>
+            <p class="project-subtitle">GAN-Generated Handwritten Data</p>
+            <p class="project-summary">Synthetic dataset generation for improving handwritten Kannada digit recognition.</p>
+            <ul class="project-details">
+              <li>Created a dataset of handwritten Kannada digits using GANs and DCGANs to augment training data.</li>
+              <li>Visualized generated samples and model performance using Plotly.</li>
+            </ul>
+            <div class="project-tags">
+              <span>GANs</span><span>DCGAN</span><span>Plotly</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-year">2022</span>
+            <h3><span class="project-icons" aria-hidden="true">📊</span> Customer Personality Analysis</h3>
+            <p class="project-subtitle">Unsupervised Learning &amp; Clustering</p>
+            <p class="project-summary">Customer segmentation using unsupervised learning to uncover distinct personality and behavior groups.</p>
+            <ul class="project-details">
+              <li>Applied K-means, Agglomerative Clustering, GMM, and Mean Shift on customer personality data.</li>
+              <li>Conducted exploratory data analysis and evaluated clusters using Silhouette Scores and the Elbow Method.</li>
+              <li>Presented findings with visualization graphs to compare clustering approaches.</li>
+            </ul>
+            <div class="project-tags">
+              <span>Python</span><span>Clustering</span><span>EDA</span><span>Visualization</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>Graduate Software Application Development Intern</h3>
+                  <p class="timeline-company">Intel · Folsom, CA</p>
+                </div>
+                <time>Jun 2026 to Dec 2026</time>
+              </div>
+              <ul>
+                <li>Developed and deployed five production automation flows using Python and AutoOps, replacing legacy bash implementations: including flows for netbatch pool prefresh (pool locking/unlocking, pool master and workstation manager restarts, DSM monitoring toggling), virtual resource locking/unlocking, pool configuration reporting, workstation cleanup, and ZeBu workstation refresh.</li>
+                <li>Migrated NBFS Data Service and NBFS Optimizer to Spring Boot 3+ as part of a broader initiative shifting NBFS from reactive to proactive ML-based prediction of NFS-related slowness disrupting netbatch job execution.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>IT Software Developer (Full Stack)</h3>
+                  <p class="timeline-company">Qualcomm · Bangalore, IN</p>
+                </div>
+                <time>Jul 2023 to Aug 2025</time>
+              </div>
+              <ul>
+                <li>Built and optimized finance applications using AngularJS, Angular 2, Spring Boot, Groovy on Grails, MySQL, and Java, implementing and consuming RESTful APIs across frontend and backend layers for business operations and BIRT reporting workflows.</li>
+                <li>Achieved 100% unit test coverage with JUnit and Mockito across multiple finance applications; used SonarQube to detect security vulnerabilities, code smells, and bugs before release.</li>
+                <li>Managed CI/CD with Jenkins, Docker containerization, and Splunk observability for reliable production releases.</li>
+                <li>Single-handedly delivered a Grails framework enhancement on time with zero bugs; used AI tools (Cline, Copilot, DragonAI, QGenie) to accelerate development and deliver ahead of deadlines.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3>Interim Intern</h3>
+                  <p class="timeline-company">Qualcomm · Bangalore, IN</p>
+                </div>
+                <time>Jan 2023 to Jun 2023</time>
+              </div>
+              <ul>
+                <li>Gained hands-on experience with Adobe Experience Manager (AEM), Java, J2EE, Sling, HTL, OSGI, HTML, and JavaScript while developing features for Qualcomm's main website.</li>
+                <li>Replicated AEM components from the ground up and authored ~30 unit tests achieving 100% code coverage.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-header">
+              <h3>Master of Science in Data Science</h3>
+              <span class="edu-gpa">GPA 3.97/4.0</span>
+            </div>
+            <p class="edu-school">University of California, San Diego</p>
+            <p class="edu-date">Expected Dec 2026 · San Diego, CA</p>
+            <p class="edu-coursework">Mobile &amp; Ubiquitous Computing, Big Data Analytics (AWS, Dask), Data Management (PostgreSQL, Neo4j, Qdrant), Statistical Modeling, ML Systems, Machine Learning</p>
+          </article>
+          <article class="edu-card">
+            <div class="edu-header">
+              <h3>Bachelor of Engineering in ECE</h3>
+              <span class="edu-gpa">GPA 4.0/4.0</span>
+            </div>
+            <p class="edu-school">B.M.S. College of Engineering</p>
+            <p class="edu-date">2019 to 2023 · Bangalore, India</p>
+            <p class="edu-coursework">C &amp; Python Programming, Machine Learning, Deep Learning, Data Structures &amp; Algorithms, Embedded Systems, Computer Networks</p>
+          </article>
+        </div>
+
+        <div class="publication">
+          <h3 class="subsection-title">Publication</h3>
+          <article class="pub-card">
+            <h4>A Comparative Study of CNN Models Built with TensorFlow and Theano for Forest Fire Detection</h4>
+            <p>International Journal of Computer Sciences and Engineering. Collaborative dataset analysis and model evaluation across TensorFlow and Theano frameworks.</p>
+            <a href="https://ijcseonline.org/index.php/j/article/view/6632/6621" target="_blank" rel="noopener noreferrer" class="pub-link">Read paper →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <div class="skill-tags">
+              <span>C</span><span>C++</span><span>Java</span><span>Python</span><span>R</span><span>JavaScript</span><span>TypeScript</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <div class="skill-tags">
+              <span>AngularJS</span><span>Angular 2</span><span>React</span><span>HTML</span><span>CSS</span><span>Android Studio</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; Data</h3>
+            <div class="skill-tags">
+              <span>Spring Boot</span><span>Grails</span><span>REST APIs</span><span>PostgreSQL</span><span>MySQL</span><span>Neo4j</span><span>Qdrant</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>ML &amp; Analytics</h3>
+            <div class="skill-tags">
+              <span>PyTorch</span><span>TensorFlow</span><span>Pandas</span><span>NumPy</span><span>Streamlit</span><span>Plotly</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>DevOps &amp; Cloud</h3>
+            <div class="skill-tags">
+              <span>AWS</span><span>GCP</span><span>Docker</span><span>Jenkins</span><span>GitHub</span><span>Linux</span><span>Splunk</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Testing &amp; AI Tools</h3>
+            <div class="skill-tags">
+              <span>JUnit</span><span>Mockito</span><span>SonarQube</span><span>Cursor</span><span>Copilot</span><span>Cline</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="achievements">
+      <div class="container">
+        <h2 class="section-title">Achievements &amp; Certifications</h2>
+        <div class="achievements-grid">
+          <article class="achievement-card">
+            <span class="achievement-year">2024</span>
+            <h3>Qualcomm OneIT Hackathon, Top 14</h3>
+            <p>Built QBytes, a multi-agent AI newsletter generator, ranking in the top 14 of 100+ entries within 24 hours.</p>
+          </article>
+          <article class="achievement-card">
+            <span class="achievement-year">2022</span>
+            <h3>Code for Good, Finalist</h3>
+            <p>JPMorgan Chase 24-hour hackathon finalist. Developed a React, Django, SQLite, and SASS application for nonprofit SOBUS.</p>
+          </article>
+          <article class="achievement-card">
+            <span class="achievement-year">Events</span>
+            <h3>MLBUZZ, Top 20</h3>
+            <p>Built a high-accuracy image classification model at MLBUZZ. Also participated in Qbuzz and AI Day tech events.</p>
+          </article>
+          <article class="achievement-card">
+            <span class="achievement-year">2023</span>
+            <h3>Published Research</h3>
+            <p>Co-authored "A Comparative Study of CNN Models Built with TensorFlow and Theano for Forest Fire Detection" in IJCSE.</p>
+          </article>
+        </div>
+        <div class="cert-list">
+          <h3 class="subsection-title">Certifications</h3>
+          <ul>
+            <li>Architecting with Google Compute Engine (Google Cloud, Coursera)</li>
+            <li>Python Data Structures &amp; Programming for Everybody (University of Michigan, Coursera)</li>
+            <li>AI For Everyone (DeepLearning.AI, Coursera)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="beyond">
+      <div class="container">
+        <h2 class="section-title">Beyond Work</h2>
+        <div class="beyond-grid">
+          <article class="beyond-card">
+            <h3>Music</h3>
+            <ul>
+              <li>Trained Carnatic music singer with around 19 years of experience; certified in Junior Grade Carnatic Music.</li>
+              <li>Play the veena, a stringed instrument, with 15 years of training.</li>
+              <li>Won a prize for singing at Qualcomm's OneIT Got Talent.</li>
+            </ul>
+          </article>
+          <article class="beyond-card">
+            <h3>Art</h3>
+            <ul>
+              <li>Trained in oil painting, Tanjore art, watercolor, and pencil sketching.</li>
+              <li>Won multiple prizes across different painting styles and mediums.</li>
+            </ul>
+          </article>
+          <article class="beyond-card">
+            <h3>Reading &amp; Travel</h3>
+            <ul>
+              <li>Love reading books. It gives me a break from the screen and helps with creativity and brain development.</li>
+              <li>Enjoy traveling to new places, exploring different cuisines, and learning about local cultures and languages.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="contact-lead">I'm open to opportunities in data science, ML engineering, and full-stack development. Feel free to reach out on LinkedIn.</p>
+        <div class="contact-links contact-links-single">
+          <a href="https://www.linkedin.com/in/mythili-velapakam" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-icon">in</span>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">mythili-velapakam</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Mythili Velapakam.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+﻿# Privacy — do not publish resume
+Mythili_M_V_Resume.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
