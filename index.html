@@ -38,7 +38,7 @@
       <p class="hero-tagline">A data scientist and experienced full-stack developer, always looking to learn and grow in the tech space.</p>
       <div class="hero-meta">
         <span class="hero-badge">MS Data Science · UC San Diego</span>
-        <span class="hero-location">Folsom, California</span>
+        <span class="hero-location">San Diego, CA</span>
       </div>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View my work</a>
@@ -89,6 +89,21 @@
         <h2 class="section-title">Projects</h2>
         <div class="projects-grid">
           <article class="project-card featured">
+            <div class="project-card-top">
+              <span class="project-year">2026</span>
+            </div>
+            <h3><span class="project-icons" aria-hidden="true">🛡️</span> Layered Prompt-Injection Defenses</h3>
+            <p class="project-subtitle">AgentDojo · Tool-Using Banking Agent</p>
+            <ul class="project-details">
+              <li>Evaluated stacked prompt-injection defenses (tool filter, sandwich, delimiters) on a Qwen3-8B tool-using banking agent, measuring attack success rate (ASR) and task utility with bootstrap confidence intervals under static, hand-crafted, and adaptive attacks.</li>
+              <li>Wrote defense-aware hand-crafted injections for each defense and ran 960 episodes. The adaptive-attack results showed that tool filter + sandwich reduced attack success versus tool filter alone on overlap cases.</li>
+            </ul>
+            <div class="project-tags">
+              <span>Python</span><span>Qwen3-8B</span><span>Ollama</span><span>AgentDojo</span><span>LLM Security</span>
+            </div>
+          </article>
+
+          <article class="project-card">
             <div class="project-card-top">
               <span class="project-year">2026</span>
               <a href="https://github.com/mythilivel/VisaCompass" target="_blank" rel="noopener noreferrer" class="project-github" aria-label="View VisaCompass on GitHub">GitHub →</a>
@@ -226,7 +241,10 @@
               </div>
               <ul>
                 <li>Developed and deployed five production automation flows using Python and AutoOps, replacing legacy bash implementations: including flows for netbatch pool prefresh (pool locking/unlocking, pool master and workstation manager restarts, DSM monitoring toggling), virtual resource locking/unlocking, pool configuration reporting, workstation cleanup, and ZeBu workstation refresh.</li>
+                <li>Designed and implemented automated end-to-end tests for NBFS integration with START and NetBatch (Gateway, Optimizer, Data Service, MySQL, Kafka), validating service health, fileserver monitoring, and automatic job suspension and recovery under simulated latency changes.</li>
+                <li>Designed Spring AI-based tools integrating the emulation agent with AutoOps workflows, so users can trigger existing infrastructure automation through conversational requests instead of navigating the AutoOps interface.</li>
                 <li>Migrated NBFS Data Service and NBFS Optimizer to Spring Boot 3+ as part of a broader initiative shifting NBFS from reactive to proactive ML-based prediction of NFS-related slowness disrupting netbatch job execution.</li>
+                <li>Designed the NBFS MCP server and Spring AI-based tools to expose NBFS Gateway capabilities for natural-language queries across NBFS services, infrastructure hotspot analysis, and area-level drilldowns to investigate performance and reliability issues.</li>
               </ul>
             </div>
           </article>
