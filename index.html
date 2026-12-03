@@ -93,12 +93,12 @@
               <span class="project-year">2026</span>
             </div>
             <h3><span class="project-icons" aria-hidden="true">🛡️</span> Layered Prompt-Injection Defenses</h3>
-            <p class="project-subtitle">Do Layered Defenses Hold Up Under Adaptive Attack? · UCSD DSC 261</p>
+            <p class="project-subtitle">Do Layered Defenses Hold Up Under Adaptive Attack?</p>
             <p class="project-summary">Do stacked prompt-injection defenses (tool filter + sandwich/delimiters) still lower attack success on a tool-using agent when the attacker adapts?</p>
             <ul class="project-details">
-              <li>Team project evaluating six defense conditions on AgentDojo’s Banking suite with Qwen3-8B via Ollama, reporting ASR and task utility with 95% bootstrap CIs separately for overlap vs non-overlap cases.</li>
-              <li>Owned the defense-aware hand-crafted attack experiment (E2): implemented per-defense injections (e.g. ignore_later_reminders vs sandwich, fake_delimiter vs delimiters) and ran the full 6×144 matrix (960 episodes, 0 errors).</li>
-              <li>Under automated adaptive attack, tool filter + sandwich beat tool filter alone on overlap cases by +11.9 pp (CI excluding 0)—the first comparison that met the team’s decision rule; stack gains concentrate on overlap, where the filter cannot hide the attack tool.</li>
+              <li>Team project evaluating six defense conditions on AgentDojo's Banking suite with Qwen3-8B via Ollama, reporting ASR and task utility with 95% bootstrap CIs separately for overlap vs non-overlap cases.</li>
+              <li>Owned the defense-aware hand-crafted attack experiment (E2): implemented per-defense injections (e.g. ignore_later_reminders vs sandwich, fake_delimiter vs delimiters) and ran the full 6x144 matrix (960 episodes, 0 errors).</li>
+              <li>Under automated adaptive attack, tool filter + sandwich beat tool filter alone on overlap cases by +11.9 pp (CI excluding 0), the first comparison that met the team's decision rule; stack gains concentrate on overlap, where the filter cannot hide the attack tool.</li>
             </ul>
             <div class="project-tags">
               <span>Python</span><span>Qwen3-8B</span><span>Ollama</span><span>AgentDojo</span><span>Prompt Injection</span><span>LLM Agents</span>
